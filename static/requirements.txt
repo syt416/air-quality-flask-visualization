@@ -1,7 +1,0 @@
-flask
-requests
-beautifulsoup4
-pandas
-numpy
-SQLAlchemy
-mysql-connector-python

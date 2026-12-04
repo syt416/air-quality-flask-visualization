@@ -43,7 +43,7 @@ pip install -r requirements.txt
 
 按以下顺序执行：
 
-```bash
+
 # 1.（可选）重新爬取数据，生成 aqi_raw.csv
 python crawler.py
 
@@ -55,7 +55,6 @@ python data_processor.py
 
 # 4. 启动 Web 服务
 python app.py
-```
 
 启动后在浏览器访问：<http://localhost:5000>
 
@@ -64,6 +63,8 @@ python app.py
 - 数据网站：天气后报（http://www.tianqihoubao.com/aqi/）
 - 采集范围：北京、上海、广州、深圳、杭州等城市的历史空气质量数据
 - 指标：AQI、质量等级、PM2.5、PM10、SO2、CO、NO2、O3
+
+- **免责声明**：本项目数据来自公开网站天气后报，数据版权归原网站所有；本项目仅用于课程学习与技术研究，不用于任何商业用途，如涉及版权问题请联系作者删除。仓库不直接提供数据文件。
 
 ## 可视化功能
 
